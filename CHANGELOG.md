@@ -33,4 +33,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Extensible theme registry
 - Complete color scheme definitions for each theme
 
-[1.0.0]: https://github.com/gerp93/KVG_Themes_Flet/releases/tag/v1.0.0
+[1.0.0]: https://github.com/kvgenius/KVG_Themes_Flet/releases/tag/v1.0.0

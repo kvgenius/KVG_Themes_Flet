@@ -1,6 +1,6 @@
 # KVG Themes for Flet
 
-A vibrant collection of pre-built themes for Flet applications, ported from the [KVG_Themes](https://github.com/gerp93/KVG_Themes) TKinter library. Bring eye-catching colors and distinctive styles to your Flet apps with zero hassle!
+A vibrant collection of pre-built themes for Flet applications, ported from the [KVG_Themes](https://github.com/kvgenius/KVG_Themes) TKinter library. Bring eye-catching colors and distinctive styles to your Flet apps with zero hassle!
 
 ## 🎨 Features
 
@@ -17,7 +17,7 @@ A vibrant collection of pre-built themes for Flet applications, ported from the 
 Install directly from this repository:
 
 ```bash
-git clone https://github.com/gerp93/KVG_Themes_Flet.git
+git clone https://github.com/kvgenius/KVG_Themes_Flet.git
 cd KVG_Themes_Flet
 pip install -e .
 ```
@@ -25,7 +25,7 @@ pip install -e .
 Or install from source:
 
 ```bash
-pip install git+https://github.com/gerp93/KVG_Themes_Flet.git
+pip install git+https://github.com/kvgenius/KVG_Themes_Flet.git
 ```
 
 ## 🚀 Quick Start
@@ -273,8 +273,8 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ## 🙏 Credits
 
-- Ported from [KVG_Themes](https://github.com/gerp93/KVG_Themes) TKinter library
-- Originally created for [KVGroove](https://github.com/gerp93/KVGroove) music player
+- Ported from [KVG_Themes](https://github.com/kvgenius/KVG_Themes) TKinter library
+- Originally created for [KVGroove](https://github.com/kvgenius/KVGroove) music player
 - Adapted for Flet by the community
 
 ## 🤝 Contributing
@@ -288,7 +288,7 @@ Contributions are welcome! Feel free to:
 
 ## 🐛 Issues
 
-Found a bug or have a feature request? Please open an issue on [GitHub](https://github.com/gerp93/KVG_Themes_Flet/issues).
+Found a bug or have a feature request? Please open an issue on [GitHub](https://github.com/kvgenius/KVG_Themes_Flet/issues).
 
 ---
 
